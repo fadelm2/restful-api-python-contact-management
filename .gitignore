@@ -1,18 +1,35 @@
-# Node
+# Python / Backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+*.db
+*.sqlite3
+
+# Node / Frontend
 node_modules/
-frontend/node_modules/
-
-# Vite
-frontend/dist/
 dist/
-
-# Env
+dist-ssr/
+*.local
 .env
-
-# Logs
-*.log
-
-# OS
+.env.*.local
 .DS_Store
-.idea
+
+# IDEs
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# Original Go codebase reference
 golang-clean-architectur-jwt-roles-main/
